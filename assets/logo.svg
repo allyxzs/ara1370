@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1370 logo">
+<rect width="240" height="240" rx="48" fill="#04150c"/>
+<rect x="34" y="42" width="172" height="156" rx="18" fill="#0a2e1a" stroke="#34d399" stroke-width="5"/>
+<rect x="52" y="66" width="30" height="48" rx="6" fill="#a3e635"/>
+<rect x="90" y="58" width="30" height="56" rx="6" fill="#fbbf24"/>
+<rect x="128" y="70" width="30" height="44" rx="6" fill="#f87171"/>
+<rect x="44" y="118" width="152" height="10" rx="5" fill="#7c4a21"/>
+<rect x="52" y="142" width="44" height="34" rx="6" fill="#14532d" stroke="#a3e635" stroke-width="3"/>
+<rect x="106" y="142" width="44" height="34" rx="6" fill="#14532d" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="176" cy="159" r="14" fill="none" stroke="#f87171" stroke-width="5"/>
+<path d="M166 149 L186 169" stroke="#f87171" stroke-width="5" stroke-linecap="round"/>
+</svg>
