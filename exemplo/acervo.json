@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "fic-a",
+      "title": "Fictional collection A",
+      "language_label": "language name as provided by the community (placeholder)",
+      "authorization": "documented",
+      "provenance": "Fictional provenance note A",
+      "access": "public",
+      "format": "audio (fictional)",
+      "metadata_fields_done": 9,
+      "metadata_fields_total": 10,
+      "community_review": true
+    },
+    {
+      "id": "fic-b",
+      "title": "Fictional collection B",
+      "language_label": "language name as provided by the community (placeholder)",
+      "authorization": "documented",
+      "provenance": "Fictional provenance note B",
+      "access": "public",
+      "format": "text (fictional)",
+      "metadata_fields_done": 7,
+      "metadata_fields_total": 10,
+      "community_review": true
+    },
+    {
+      "id": "fic-c",
+      "title": "Fictional collection C",
+      "language_label": "language name as provided by the community (placeholder)",
+      "authorization": "pending",
+      "provenance": "Fictional provenance note C",
+      "access": "public",
+      "format": "audio (fictional)",
+      "metadata_fields_done": 10,
+      "metadata_fields_total": 10,
+      "community_review": true
+    },
+    {
+      "id": "fic-d",
+      "title": "Fictional collection D",
+      "language_label": "language name as provided by the community (placeholder)",
+      "authorization": "documented",
+      "provenance": "Fictional provenance note D",
+      "access": "public",
+      "format": "video (fictional)",
+      "metadata_fields_done": 4,
+      "metadata_fields_total": 10,
+      "community_review": false
+    },
+    {
+      "id": "fic-e",
+      "title": "Fictional collection E",
+      "language_label": "language name as provided by the community (placeholder)",
+      "authorization": "documented",
+      "provenance": "Fictional provenance note E",
+      "access": "community-only",
+      "format": "audio (fictional)",
+      "metadata_fields_done": 10,
+      "metadata_fields_total": 10,
+      "community_review": true
+    },
+    {
+      "id": "fic-f",
+      "title": "Fictional collection F",
+      "language_label": "language name as provided by the community (placeholder)",
+      "authorization": "unknown",
+      "provenance": "Fictional provenance note F",
+      "access": "restricted",
+      "format": "text (fictional)",
+      "metadata_fields_done": 5,
+      "metadata_fields_total": 10,
+      "community_review": false
+    }
+  ]
+}
